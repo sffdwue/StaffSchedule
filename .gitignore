@@ -1,0 +1,23 @@
+# ---------------------------------------------------------------------------
+# Backend repository (StaffSchedule.sln)
+# The Angular front end lives in its own repository and is cloned into ./web,
+# so it is excluded here to keep the two histories separate.
+# ---------------------------------------------------------------------------
+web/
+
+# Build output of the front end, copied in by publish-web.ps1
+src/gateway/StaffSchedule.Gateway/wwwroot/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Local overrides — keep connection strings and signing keys out of source control
+appsettings.Local.json
+appsettings.Production.json
+*.local.json
+.env
