@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Staff Schedule & Working Hours
 
 A weekly staff scheduling system with working-hours tracking, built as .NET microservices
@@ -271,3 +272,7 @@ SampleProject/
 ├── tests/StaffSchedule.Shared.Tests/
 └── web/                                    Angular front end
 ```
+=======
+# StaffSchedule
+SampleStaffPortal
+>>>>>>> 306bcebc92f4bf395f8d7780f22eb62650db7b9c
